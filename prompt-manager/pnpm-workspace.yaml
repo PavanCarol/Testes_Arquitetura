@@ -1,0 +1,10 @@
+allowBuilds:
+  '@prisma/client': set this to true or false
+  '@prisma/engines': false
+  lefthook: false
+  prisma: false
+  sharp: set this to true or false
+  unrs-resolver: set this to true or false
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
